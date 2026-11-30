@@ -1,0 +1,17 @@
+{
+  "source": "Basket_Phone_Mount_Project.3mf",
+  "unit": "mm",
+  "scale": 1,
+  "mount_bounds_size": [
+    76.199997,
+    107.3028412,
+    94.3003234
+  ],
+  "throat_nominal": 50.8,
+  "screw_centers_spacing": 38.1,
+  "screw_center_height_above_inner_shelf": 12.7,
+  "screw_tip_diameter_approx": 9.966,
+  "screw_overall_length": 69.85,
+  "screw_head_diameter_approx": 19.05,
+  "note": "Digital mesh dimensions; printed fit and monitor geometry unverified."
+}
